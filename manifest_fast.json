@@ -1,0 +1,26 @@
+{
+  "name": "Blink LED Fast",
+  "version": "1.0.0",
+  "home_assistant_domain": "esphome",
+  "funding_url": "https://esphome.io/guides/supporters.html",
+  "new_install_prompt_erasable": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "bootloader.bin",
+          "offset": 4096
+        },
+        {
+          "path": "partitions.bin",
+          "offset": 32768
+        },
+        {
+          "path": "firmware_fast.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ]
+}
